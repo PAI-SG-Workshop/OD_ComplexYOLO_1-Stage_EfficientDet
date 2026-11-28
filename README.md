@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-od_complexyolo_1-stage_efficientdet)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # OD_ComplexYOLO_1-Stage_EfficientDet
 
 **EfficientDet - ComplexYOLO track - training and test evaluation**
